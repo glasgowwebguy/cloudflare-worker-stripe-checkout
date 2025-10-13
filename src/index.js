@@ -18,7 +18,7 @@ export default {
 		
 		// Define CORS headers for all responses
 		const corsHeaders = {
-			'Access-Control-Allow-Origin': 'https://paintguard.uk',
+			'Access-Control-Allow-Origin': 'https://site.uk',
 			'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
 			'Access-Control-Allow-Headers': 'Content-Type',
 		};
