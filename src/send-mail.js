@@ -2,7 +2,7 @@ export async function sendMail(request, env, ctx) {
   // Define allowed origins
   const allowedOrigins = [
     'http://localhost:8888', // Local development
-    'https://paintguard.uk',
+    'https://site.uk',
   ];
 
   // Determine the origin from the request headers
@@ -71,7 +71,7 @@ export async function sendMail(request, env, ctx) {
       },
       body: JSON.stringify({
         from: 'Contact Form <onboarding@resend.dev>',
-        to: [env.SEND_EMAIL_TO || 'paintguardtool@gmail.com'], // Fallback to default email
+        to: [env.SEND_EMAIL_TO || 'site@gmail.com'], // Fallback to default email
         subject: `New Contact Form Submission from ${name}`,
         html: `
           <h3>New Message from ${name}</h3>
