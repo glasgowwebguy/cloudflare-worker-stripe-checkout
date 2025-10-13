@@ -1,7 +1,7 @@
 export async function getPrices(request, env, ctx) {
   // Define CORS headers
   const corsHeaders = {
-    'Access-Control-Allow-Origin': 'https://paintguard.uk',
+    'Access-Control-Allow-Origin': 'https://site.uk',
     'Access-Control-Allow-Methods': 'GET, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type',
     'Cache-Control': 'no-store', // Prevent caching
