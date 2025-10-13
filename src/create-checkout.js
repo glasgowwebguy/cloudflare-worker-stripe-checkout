@@ -1,7 +1,7 @@
 export async function createCheckout(request, env, ctx) {
   // Define CORS headers
   const corsHeaders = {
-    'Access-Control-Allow-Origin': 'https://paintguard.uk',
+    'Access-Control-Allow-Origin': 'https://site.uk',
     'Access-Control-Allow-Methods': 'POST, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type',
   };
@@ -59,8 +59,8 @@ export async function createCheckout(request, env, ctx) {
       'mode': 'payment',
       'line_items[0][price]': priceId,
       'line_items[0][quantity]': quantityInt,
-      'success_url': 'https://paintguard.uk/success.html',
-      'cancel_url': 'https://paintguard.uk/cancel.html',
+      'success_url': 'https://site.uk/success.html',
+      'cancel_url': 'https://site.uk/cancel.html',
       'billing_address_collection': 'required',
       'metadata[source]': 'netlify-stripe-checkout',
     });
